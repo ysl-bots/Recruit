@@ -12,7 +12,7 @@
   사이트 필터 결과 전체 수집 → 소스 간 병합 → 결과에서 빠진 공고는 마감 처리
   → data/state.json, data/postings.json, data/health.json 커밋
 
-[weekly-publish] 월요일 08:17 KST
+[weekly-publish] 월요일 00:07 KST
   마감 임박(D-7) · 이번 주 신규 · 상시 → Recruit-Subscribe-IT Issue ("[IT 공채] 11월 4째주 …")
   → data/weekly/YYYY-Www.json 커밋
 ```

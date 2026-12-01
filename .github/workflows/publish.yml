@@ -3,7 +3,7 @@ name: weekly-publish
 # 주간 Issue를 Recruit-Subscribe-IT에 발행한다. 같은 주에 이미 발행 기록(data/state.json meta.published)이 있으면 건너뛴다.
 on:
   schedule:
-    - cron: "17 23 * * 0" # 월요일 08:17 KST (UTC 일요일 23:17)
+    - cron: "7 15 * * 0" # 월요일 00:07 KST (UTC 일요일 15:07, 정각 회피)
   workflow_dispatch:
     inputs:
       dry_run:
