@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_collected": "2026-12-04T06:36:17+09:00",
+  "last_collected": "2026-12-04T20:06:10+09:00",
   "last_errors": {},
   "published": {
    "2026-W48": {
@@ -3398,7 +3398,7 @@
     "2026-W48",
     "2026-W49"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "db62adee7799",
@@ -5077,7 +5077,7 @@
    "published_weeks": [
     "2026-W49"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "4f94b016dd14",
@@ -5258,7 +5258,7 @@
    "published_weeks": [
     "2026-W49"
    ],
-   "status": "open"
+   "status": "closed"
   },
   {
    "id": "f89ef2b4964c",
@@ -6541,6 +6541,93 @@
    "status": "open"
   },
   {
+   "id": "0f49664c905a",
+   "company": "우리에프아이에스",
+   "company_name": "우리에프아이에스",
+   "title": "[우리에프아이에스] [2026 신입사원 수시채용] 정보보안/보호 부문",
+   "deadline": "2026-12-09",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369010",
+     "url": "https://linkareer.com/activity/369010"
+    }
+   ],
+   "job_tags": [
+    "DevOps/클라우드/보안"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.woorifis.com/job_posting/5nkviPgz",
+   "homepage_url": "https://woorifis.careerlink.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "2d843f314378",
+   "company": "현대케피코",
+   "company_name": "현대케피코",
+   "title": "2027년 상반기 신입 채용",
+   "deadline": "2026-12-20",
+   "deadline_type": "date",
+   "start_date": "2026-12-07",
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107518",
+     "url": "https://jasoseol.com/recruit/107518"
+    }
+   ],
+   "job_tags": [
+    "QA",
+    "시스템프로그래머",
+    "응용프로그래머",
+    "서버·백엔드개발"
+   ],
+   "divisions": [
+    {
+     "name": "선행품질(제어기/전력변환)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "품질보증(제어기/제어부품)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "파워트레인 제어시스템 개발 및 검증",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "SDV차량제어 SW개발",
+     "is_it": true,
+     "employment": "신입"
+    }
+   ],
+   "it_divisions": [
+    "선행품질(제어기/전력변환)",
+    "품질보증(제어기/제어부품)",
+    "파워트레인 제어시스템 개발 및 검증",
+    "SDV차량제어 SW개발"
+   ],
+   "apply_url": "https://hyundai-kefico.recruiter.co.kr/career/jobs/135900",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
    "id": "4b43f2ddcce2",
    "company": "웅진",
    "company_name": "웅진",
@@ -6675,6 +6762,131 @@
    "status": "open"
   },
   {
+   "id": "6ff102588d41",
+   "company": "지마켓",
+   "company_name": "지마켓",
+   "title": "[지마켓] Product Detail & Travel Engineering 백엔드 엔지니어",
+   "deadline": "2026-12-18",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369165",
+     "url": "https://linkareer.com/activity/369165"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.gmarket.com/job_posting/NnRAxoGm",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "a153e1aaa12f",
+   "company": "쎄트렉아이",
+   "company_name": "쎄트렉아이",
+   "title": "2026년 12월 신입 채용, SI Future-Ship 모집",
+   "deadline": "2026-12-20",
+   "deadline_type": "date",
+   "start_date": "2026-12-07",
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107546",
+     "url": "https://jasoseol.com/recruit/107546"
+    },
+    {
+     "source": "linkareer",
+     "source_id": "369230",
+     "url": "https://linkareer.com/activity/369230"
+    }
+   ],
+   "job_tags": [
+    "시스템프로그래머",
+    "응용프로그래머",
+    "HW·임베디드",
+    "데이터엔지니어",
+    "데이터분석",
+    "DBA",
+    "백엔드/서버개발",
+    "시스템/ERP개발"
+   ],
+   "divisions": [
+    {
+     "name": "SW - 임베디드 (학사)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "SW - DBA (학사)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "HW - 전자 (학사)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "SW - 비행제어 (석/박사)",
+     "is_it": true,
+     "employment": "신입"
+    }
+   ],
+   "it_divisions": [
+    "SW - 임베디드 (학사)",
+    "SW - DBA (학사)",
+    "HW - 전자 (학사)",
+    "SW - 비행제어 (석/박사)"
+   ],
+   "apply_url": "https://satreci.careerlink.kr/jobs/RC20261202040080",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "b7f10b347d1b",
+   "company": "우리에프아이에스",
+   "company_name": "우리에프아이에스",
+   "title": "[우리에프아이에스] [2026 신입사원 수시채용] IT 개발/운영 부문",
+   "deadline": "2026-12-09",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369015",
+     "url": "https://linkareer.com/activity/369015"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.woorifis.com/job_posting/zqLtaN9b",
+   "homepage_url": "https://woorifis.careerlink.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
    "id": "d2192f70d7d2",
    "company": "펄어비스",
    "company_name": "펄어비스",
@@ -6726,6 +6938,35 @@
    "it_divisions": [],
    "apply_url": "https://jusung.career.greetinghr.com/ko/o/247068",
    "homepage_url": "https://jusung.career.greetinghr.com/ko/home",
+   "detail_checked": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "efaa481373e0",
+   "company": "경신홀딩스",
+   "company_name": "경신홀딩스",
+   "title": "[경신홀딩스] 2026년 부문별 신입/경력사원 채용",
+   "deadline": "2026-12-17",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369229",
+     "url": "https://linkareer.com/activity/369229"
+    }
+   ],
+   "job_tags": [
+    "IT기획/PM/PO"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://kyungshin.recruiter.co.kr/career/jobs/136002",
+   "homepage_url": "https://www.kyungshinholdings.com/kor/main/main.html",
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",

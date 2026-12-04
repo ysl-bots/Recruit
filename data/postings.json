@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-04T06:36:17+09:00",
- "count": 138,
+ "updated": "2026-12-04T20:06:10+09:00",
+ "count": 141,
  "postings": [
   {
    "id": "16bd8b1c9c07",
@@ -183,100 +183,6 @@
    "apply_url": "https://recruit.kakaobank.com/jobs/273021",
    "homepage_url": null,
    "detail_checked": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-04",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W49"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "ea6af5978b0b",
-   "company": "펄어비스",
-   "company_name": "펄어비스",
-   "title": "[펄어비스] [인턴십] QA Beginner 인턴십 모집",
-   "deadline": "2026-12-04",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "체험형 인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "367392",
-     "url": "https://linkareer.com/activity/367392"
-    }
-   ],
-   "job_tags": [
-    "QA/기술지원"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://www.pearlabyss.com/ko-KR/Company/Careers/detail?_jobOpeningNo=878",
-   "homepage_url": "https://www.pearlabyss.com/ko-KR",
-   "detail_checked": true,
-   "first_seen": "2026-11-27",
-   "last_seen": "2026-12-04",
-   "published_weeks": [
-    "2026-W49"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "cf0334fa8162",
-   "company": "한국수자원공사",
-   "company_name": "한국수자원공사",
-   "title": "[한국수자원공사] 2026년 하반기 AI 체험형 인턴 채용",
-   "deadline": "2026-12-04",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "체험형 인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "367142",
-     "url": "https://linkareer.com/activity/367142"
-    }
-   ],
-   "job_tags": [
-    "AI/ML엔지니어"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://kwater.recruit-zone.co.kr/recruits/6afd320d5d0a3cedd8c8fc0b",
-   "homepage_url": null,
-   "detail_checked": true,
-   "first_seen": "2026-11-26",
-   "last_seen": "2026-12-04",
-   "published_weeks": [
-    "2026-W49"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "d699bf7f5bab",
-   "company": "한국원자력안전기술원",
-   "company_name": "한국원자력안전기술원",
-   "title": "[한국원자력안전기술원] 2027년 상반기 직원채용",
-   "deadline": "2026-12-04",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "365813",
-     "url": "https://linkareer.com/activity/365813"
-    }
-   ],
-   "job_tags": [
-    "QA/기술지원"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://kins.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=272885",
-   "homepage_url": "https://www.kins.re.kr/index",
-   "detail_checked": true,
    "first_seen": "2026-11-21",
    "last_seen": "2026-12-04",
    "published_weeks": [
@@ -1072,6 +978,64 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "b7f10b347d1b",
+   "company": "우리에프아이에스",
+   "company_name": "우리에프아이에스",
+   "title": "[우리에프아이에스] [2026 신입사원 수시채용] IT 개발/운영 부문",
+   "deadline": "2026-12-09",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369015",
+     "url": "https://linkareer.com/activity/369015"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.woorifis.com/job_posting/zqLtaN9b",
+   "homepage_url": "https://woorifis.careerlink.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "0f49664c905a",
+   "company": "우리에프아이에스",
+   "company_name": "우리에프아이에스",
+   "title": "[우리에프아이에스] [2026 신입사원 수시채용] 정보보안/보호 부문",
+   "deadline": "2026-12-09",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369010",
+     "url": "https://linkareer.com/activity/369010"
+    }
+   ],
+   "job_tags": [
+    "DevOps/클라우드/보안"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.woorifis.com/job_posting/5nkviPgz",
+   "homepage_url": "https://woorifis.careerlink.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "published_weeks": [],
    "status": "open"
@@ -1903,6 +1867,35 @@
    "status": "open"
   },
   {
+   "id": "efaa481373e0",
+   "company": "경신홀딩스",
+   "company_name": "경신홀딩스",
+   "title": "[경신홀딩스] 2026년 부문별 신입/경력사원 채용",
+   "deadline": "2026-12-17",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369229",
+     "url": "https://linkareer.com/activity/369229"
+    }
+   ],
+   "job_tags": [
+    "IT기획/PM/PO"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://kyungshin.recruiter.co.kr/career/jobs/136002",
+   "homepage_url": "https://www.kyungshinholdings.com/kor/main/main.html",
+   "detail_checked": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
    "id": "4c162a2f59ef",
    "company": "한전원자력연료",
    "company_name": "한전원자력연료",
@@ -2045,6 +2038,160 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-01",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "6ff102588d41",
+   "company": "지마켓",
+   "company_name": "지마켓",
+   "title": "[지마켓] Product Detail & Travel Engineering 백엔드 엔지니어",
+   "deadline": "2026-12-18",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369165",
+     "url": "https://linkareer.com/activity/369165"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.gmarket.com/job_posting/NnRAxoGm",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "a153e1aaa12f",
+   "company": "쎄트렉아이",
+   "company_name": "쎄트렉아이",
+   "title": "2026년 12월 신입 채용, SI Future-Ship 모집",
+   "deadline": "2026-12-20",
+   "deadline_type": "date",
+   "start_date": "2026-12-07",
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107546",
+     "url": "https://jasoseol.com/recruit/107546"
+    },
+    {
+     "source": "linkareer",
+     "source_id": "369230",
+     "url": "https://linkareer.com/activity/369230"
+    }
+   ],
+   "job_tags": [
+    "시스템프로그래머",
+    "응용프로그래머",
+    "HW·임베디드",
+    "데이터엔지니어",
+    "데이터분석",
+    "DBA",
+    "백엔드/서버개발",
+    "시스템/ERP개발"
+   ],
+   "divisions": [
+    {
+     "name": "SW - 임베디드 (학사)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "SW - DBA (학사)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "HW - 전자 (학사)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "SW - 비행제어 (석/박사)",
+     "is_it": true,
+     "employment": "신입"
+    }
+   ],
+   "it_divisions": [
+    "SW - 임베디드 (학사)",
+    "SW - DBA (학사)",
+    "HW - 전자 (학사)",
+    "SW - 비행제어 (석/박사)"
+   ],
+   "apply_url": "https://satreci.careerlink.kr/jobs/RC20261202040080",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "2d843f314378",
+   "company": "현대케피코",
+   "company_name": "현대케피코",
+   "title": "2027년 상반기 신입 채용",
+   "deadline": "2026-12-20",
+   "deadline_type": "date",
+   "start_date": "2026-12-07",
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107518",
+     "url": "https://jasoseol.com/recruit/107518"
+    }
+   ],
+   "job_tags": [
+    "QA",
+    "시스템프로그래머",
+    "응용프로그래머",
+    "서버·백엔드개발"
+   ],
+   "divisions": [
+    {
+     "name": "선행품질(제어기/전력변환)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "품질보증(제어기/제어부품)",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "파워트레인 제어시스템 개발 및 검증",
+     "is_it": true,
+     "employment": "신입"
+    },
+    {
+     "name": "SDV차량제어 SW개발",
+     "is_it": true,
+     "employment": "신입"
+    }
+   ],
+   "it_divisions": [
+    "선행품질(제어기/전력변환)",
+    "품질보증(제어기/제어부품)",
+    "파워트레인 제어시스템 개발 및 검증",
+    "SDV차량제어 SW개발"
+   ],
+   "apply_url": "https://hyundai-kefico.recruiter.co.kr/career/jobs/135900",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-04",
    "last_seen": "2026-12-04",
    "published_weeks": [],
    "status": "open"
