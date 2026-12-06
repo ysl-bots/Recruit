@@ -20,6 +20,15 @@
      "new": 6,
      "rolling": 13
     }
+   },
+   "2026-W50": {
+    "date": "2026-12-07",
+    "number": 3,
+    "counts": {
+     "urgent": 24,
+     "new": 20,
+     "rolling": 4
+    }
    }
   }
  },
@@ -270,7 +279,8 @@
    "last_seen": "2026-12-06",
    "published_weeks": [
     "2026-W48",
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -4240,7 +4250,8 @@
    "first_seen": "2026-11-23",
    "last_seen": "2026-12-06",
    "published_weeks": [
-    "2026-W48"
+    "2026-W48",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -4781,7 +4792,8 @@
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-06",
    "published_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -4874,7 +4886,8 @@
    "first_seen": "2026-11-25",
    "last_seen": "2026-12-06",
    "published_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -5319,7 +5332,8 @@
    "first_seen": "2026-11-27",
    "last_seen": "2026-12-06",
    "published_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -5351,7 +5365,8 @@
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-06",
    "published_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -5382,7 +5397,8 @@
    "first_seen": "2026-11-28",
    "last_seen": "2026-12-06",
    "published_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -5440,7 +5456,8 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-06",
    "published_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -5531,7 +5548,8 @@
    "first_seen": "2026-11-30",
    "last_seen": "2026-12-06",
    "published_weeks": [
-    "2026-W49"
+    "2026-W49",
+    "2026-W50"
    ],
    "status": "open"
   },
@@ -5562,7 +5580,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5592,7 +5612,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5621,7 +5643,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5664,7 +5688,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5695,7 +5721,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5732,7 +5760,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5762,7 +5792,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5791,7 +5823,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5820,7 +5854,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5849,7 +5885,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -5923,7 +5961,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6039,7 +6079,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6094,7 +6136,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6123,7 +6167,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6152,7 +6198,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-01",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6198,7 +6246,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6228,7 +6278,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6259,7 +6311,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6288,7 +6342,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6317,7 +6373,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6346,7 +6404,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6375,7 +6435,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6404,7 +6466,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6433,7 +6497,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6462,7 +6528,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6508,7 +6576,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6537,7 +6607,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-03",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6566,7 +6638,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6624,7 +6698,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6663,7 +6739,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6700,7 +6778,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6729,7 +6809,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6758,7 +6840,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6787,7 +6871,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6854,7 +6940,9 @@
    "detail_checked": false,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6883,7 +6971,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6912,7 +7002,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6941,7 +7033,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   },
   {
@@ -6970,7 +7064,9 @@
    "detail_checked": true,
    "first_seen": "2026-12-04",
    "last_seen": "2026-12-06",
-   "published_weeks": [],
+   "published_weeks": [
+    "2026-W50"
+   ],
    "status": "open"
   }
  ]
