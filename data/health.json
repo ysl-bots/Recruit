@@ -203,6 +203,18 @@
     "jasoseol": 18
    },
    "errors": {}
+  },
+  {
+   "date": "2026-12-08",
+   "raw": {
+    "linkareer": 118,
+    "jasoseol": 19
+   },
+   "new": {
+    "linkareer": 118,
+    "jasoseol": 19
+   },
+   "errors": {}
   }
  ],
  "disabled": {},

@@ -1,83 +1,7 @@
 {
- "updated": "2026-12-07T12:34:41+09:00",
- "count": 125,
+ "updated": "2026-12-08T16:45:34+09:00",
+ "count": 126,
  "postings": [
-  {
-   "id": "27b94a933e25",
-   "company": "아이디스",
-   "company_name": "아이디스",
-   "title": "[아이디스] 2026년 11월 수시 채용 (신입/경력)",
-   "deadline": "2026-12-07",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "367607",
-     "url": "https://linkareer.com/activity/367607"
-    }
-   ],
-   "job_tags": [
-    "프론트엔드개발",
-    "QA/기술지원"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://careers.idis.co.kr/",
-   "homepage_url": "https://www.idisglobal.com/",
-   "detail_checked": true,
-   "first_seen": "2026-11-28",
-   "last_seen": "2026-12-07",
-   "published_weeks": [
-    "2026-W49",
-    "2026-W50"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "0c6cf9cbfab1",
-   "company": "카카오뱅크",
-   "company_name": "카카오뱅크",
-   "title": "AI Native 인증 서비스 기획자 (채용연계형 인턴)",
-   "deadline": "2026-12-07",
-   "deadline_type": "date",
-   "start_date": "2026-11-20",
-   "employment": "채용연계형 인턴",
-   "sources": [
-    {
-     "source": "jasoseol",
-     "source_id": "107335",
-     "url": "https://jasoseol.com/recruit/107335"
-    }
-   ],
-   "job_tags": [
-    "네트워크·보안·운영",
-    "빅데이터·AI(인공지능)",
-    "서비스기획·PM"
-   ],
-   "divisions": [
-    {
-     "name": "AI Native 인증 서비스 기획자",
-     "is_it": true,
-     "employment": "채용연계형 인턴"
-    }
-   ],
-   "it_divisions": [
-    "AI Native 인증 서비스 기획자"
-   ],
-   "apply_url": "https://recruit.kakaobank.com/jobs/273031",
-   "homepage_url": null,
-   "detail_checked": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W49",
-    "2026-W50"
-   ],
-   "status": "open"
-  },
   {
    "id": "0970ca0d928b",
    "company": "ey한영",
@@ -104,40 +28,8 @@
    "homepage_url": "https://www.ey.com/ko_kr",
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
-    "2026-W50"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "3ce575fecdb0",
-   "company": "대한장애인체육회",
-   "company_name": "대한장애인체육회",
-   "title": "[대한장애인체육회] 2026년 제4차 채용",
-   "deadline": "2026-12-08",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "366781",
-     "url": "https://linkareer.com/activity/366781"
-    }
-   ],
-   "job_tags": [
-    "시스템/ERP개발"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://koreanpc.recruiter.co.kr/app/jobnotice/view?systemKindCode=MRS2&jobnoticeSn=273282",
-   "homepage_url": "https://www.koreanpc.kr/kik/SubManKPC",
-   "detail_checked": true,
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-07",
-   "published_weeks": [
-    "2026-W49",
     "2026-W50"
    ],
    "status": "open"
@@ -167,7 +59,7 @@
    "homepage_url": "https://www.linkagelab.co.kr",
    "detail_checked": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49",
     "2026-W50"
@@ -199,7 +91,7 @@
    "homepage_url": "https://www.ey.com/ko_kr",
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -238,7 +130,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -269,7 +161,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -300,7 +192,7 @@
    "homepage_url": "https://woorifis.careerlink.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -331,7 +223,7 @@
    "homepage_url": "https://woorifis.careerlink.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -362,7 +254,7 @@
    "homepage_url": "https://www.jusung.com",
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -393,7 +285,7 @@
    "homepage_url": "https://jusung.career.greetinghr.com/ko/home",
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -424,7 +316,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49",
     "2026-W50"
@@ -456,7 +348,7 @@
    "homepage_url": "https://www.online-pharm.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-28",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49",
     "2026-W50"
@@ -488,7 +380,7 @@
    "homepage_url": "http://www.yojin.co.kr/recruit/",
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -519,7 +411,7 @@
    "homepage_url": "https://webtoonscorp.com/",
    "detail_checked": true,
    "first_seen": "2026-11-23",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48",
     "2026-W50"
@@ -553,7 +445,7 @@
    "homepage_url": "https://webtoonscorp.com/",
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -592,7 +484,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -650,7 +542,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49",
     "2026-W50"
@@ -710,7 +602,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49",
     "2026-W50"
@@ -742,7 +634,7 @@
    "homepage_url": "https://www.hanmi.co.kr/main.hm",
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -773,7 +665,7 @@
    "homepage_url": "https://www.lotteinnovate.com/ko",
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -804,7 +696,7 @@
    "homepage_url": "https://www.tossbank.com/",
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -835,7 +727,7 @@
    "homepage_url": "https://career.hyundai-autoever.com/ko/o/247129",
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -866,7 +758,7 @@
    "homepage_url": "https://www.woongjin.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -907,7 +799,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -939,7 +831,7 @@
    "homepage_url": "https://wins21.com/kor/main/main.html",
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1015,7 +907,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1060,7 +952,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1117,7 +1009,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1148,10 +1040,39 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
+   "status": "open"
+  },
+  {
+   "id": "a54a8595c04b",
+   "company": "네이버클라우드",
+   "company_name": "네이버클라우드",
+   "title": "[NAVER Cloud] 한국어 LLM Agent 평가 및 연구 (체험형 인턴)",
+   "deadline": "2026-12-16",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "체험형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369607",
+     "url": "https://linkareer.com/activity/369607"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://recruit.navercloudcorp.com/rcrt/view.do?annoId=30005781&sw=&subJobCdArr=&sysCompanyCdArr=&empTypeCdArr=&entTypeCdArr=&workAreaCdArr=",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "published_weeks": [],
    "status": "open"
   },
   {
@@ -1196,7 +1117,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1227,10 +1148,61 @@
    "homepage_url": "https://www.kyungshinholdings.com/kor/main/main.html",
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
+   "status": "open"
+  },
+  {
+   "id": "5865b20a0596",
+   "company": "넷마블",
+   "company_name": "넷마블",
+   "title": "2027 채용전환형 인턴십",
+   "deadline": "2026-12-17",
+   "deadline_type": "date",
+   "start_date": "2026-12-07",
+   "employment": "채용연계형 인턴",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107548",
+     "url": "https://jasoseol.com/recruit/107548"
+    },
+    {
+     "source": "linkareer",
+     "source_id": "369503",
+     "url": "https://linkareer.com/activity/369503"
+    }
+   ],
+   "job_tags": [
+    "네트워크·보안·운영",
+    "서비스기획·PM",
+    "데이터분석",
+    "DevOps/클라우드/보안"
+   ],
+   "divisions": [
+    {
+     "name": "사업PM",
+     "is_it": true,
+     "employment": "채용연계형 인턴"
+    },
+    {
+     "name": "보안",
+     "is_it": true,
+     "employment": "채용연계형 인턴"
+    }
+   ],
+   "it_divisions": [
+    "사업PM",
+    "보안"
+   ],
+   "apply_url": "https://career.netmarble.com/announce/view?anno_id=1905",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "published_weeks": [],
    "status": "open"
   },
   {
@@ -1260,7 +1232,7 @@
    "homepage_url": "https://www.knfc.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1378,7 +1350,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1409,7 +1381,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1478,7 +1450,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1538,10 +1510,76 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
+   "status": "open"
+  },
+  {
+   "id": "4a08e6f651e8",
+   "company": "ktpm",
+   "company_name": "kt p&m",
+   "title": "2027년 상반기 신입사원 채용",
+   "deadline": "2026-12-21",
+   "deadline_type": "date",
+   "start_date": "2026-12-08",
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107561",
+     "url": "https://jasoseol.com/recruit/107561"
+    }
+   ],
+   "job_tags": [
+    "네트워크·보안·운영"
+   ],
+   "divisions": [
+    {
+     "name": "IT 정보보안",
+     "is_it": true,
+     "employment": "신입"
+    }
+   ],
+   "it_divisions": [
+    "IT 정보보안"
+   ],
+   "apply_url": "https://kt.recruiter.co.kr/career/jobs/136550",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "368dd2ab5bf7",
+   "company": "네오플",
+   "company_name": "네오플",
+   "title": "[네오플] [던전앤파이터] 게임이벤트/유료화 기획자 (근무지: 제주본사)",
+   "deadline": "2026-12-21",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369823",
+     "url": "https://linkareer.com/activity/369823"
+    }
+   ],
+   "job_tags": [
+    "게임개발/기획"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.nexon.com/recruit/10702?careerTypes=10&careerTypes=30",
+   "homepage_url": "https://careers.nexon.com/recruit/10580/mass?corpCodes=NO",
+   "detail_checked": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "published_weeks": [],
    "status": "open"
   },
   {
@@ -1586,7 +1624,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1617,7 +1655,7 @@
    "homepage_url": "https://www.nasmedia.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1650,7 +1688,7 @@
    "homepage_url": "https://www.lxinternational.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1681,7 +1719,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -1712,7 +1750,7 @@
    "homepage_url": "https://www.dine.co.kr/kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1744,7 +1782,7 @@
    "homepage_url": "https://ahnlab.recruiter.co.kr/career/home",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1775,7 +1813,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1808,7 +1846,7 @@
    "homepage_url": "https://www.ahnlab.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1839,7 +1877,7 @@
    "homepage_url": "https://www.ahnlab.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1870,7 +1908,7 @@
    "homepage_url": "https://ahnlab.recruiter.co.kr/career/home",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1901,7 +1939,7 @@
    "homepage_url": "https://www.webzen.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1932,7 +1970,7 @@
    "homepage_url": "https://www.webzen.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1963,7 +2001,7 @@
    "homepage_url": "https://www.webzen.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -1994,7 +2032,7 @@
    "homepage_url": "https://www.webzen.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2025,7 +2063,7 @@
    "homepage_url": "https://www.webzen.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2056,7 +2094,7 @@
    "homepage_url": "https://www.webzen.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2095,7 +2133,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2140,7 +2178,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2185,7 +2223,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2217,7 +2255,7 @@
    "homepage_url": "https://www.kortek.co.kr/kor/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2248,7 +2286,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -2279,7 +2317,7 @@
    "homepage_url": "https://vinegroup.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48",
     "2026-W49"
@@ -2319,7 +2357,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2355,7 +2393,7 @@
    "homepage_url": "https://www.ubivelox.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2391,7 +2429,7 @@
    "homepage_url": "https://www.npc.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2422,7 +2460,7 @@
    "homepage_url": "https://corp.oliveyoung.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2453,7 +2491,7 @@
    "homepage_url": "http://fine-tech.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2484,7 +2522,7 @@
    "homepage_url": "http://www.kwinternational.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2515,7 +2553,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2547,7 +2585,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2579,7 +2617,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2611,7 +2649,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2644,7 +2682,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2675,7 +2713,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2706,7 +2744,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -2737,7 +2775,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2768,7 +2806,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2799,7 +2837,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2831,7 +2869,7 @@
    "homepage_url": "https://www.nits-corp.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2862,7 +2900,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2893,7 +2931,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2924,7 +2962,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -2955,7 +2993,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -2986,7 +3024,7 @@
    "homepage_url": "http://www.samkee.com/eng/main/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3017,7 +3055,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3048,7 +3086,7 @@
    "homepage_url": "http://www.seohan.com/_ENG/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3079,7 +3117,7 @@
    "homepage_url": "http://www.smamerica.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3110,7 +3148,7 @@
    "homepage_url": "https://www.gabia.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3142,7 +3180,7 @@
    "homepage_url": "https://www.gwebscorp.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3174,7 +3212,7 @@
    "homepage_url": "https://www.neowiz.com/kr",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3205,7 +3243,7 @@
    "homepage_url": "https://www.neowiz.com",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3237,7 +3275,7 @@
    "homepage_url": "https://company.nexon.com/ko/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3268,7 +3306,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3299,7 +3337,7 @@
    "homepage_url": "https://www.3ds.com/ko/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3330,7 +3368,7 @@
    "homepage_url": "https://www.dorco.co.kr/kor/main/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3361,7 +3399,7 @@
    "homepage_url": "https://www.dorco.co.kr/kor/main/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3392,7 +3430,7 @@
    "homepage_url": "https://www.mais-ai.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3423,7 +3461,7 @@
    "homepage_url": "https://manpower.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3454,7 +3492,7 @@
    "homepage_url": "https://megazone.digital/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3485,7 +3523,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3517,7 +3555,7 @@
    "homepage_url": "https://vntg.recruiter.co.kr/career/home",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3549,7 +3587,7 @@
    "homepage_url": "https://sambomotors.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3580,7 +3618,7 @@
    "homepage_url": "https://roundsquare.ai/",
    "detail_checked": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3611,7 +3649,7 @@
    "homepage_url": "https://roundsquare.ai/",
    "detail_checked": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3643,7 +3681,7 @@
    "homepage_url": "https://www.pwc.com/kr/ko.html",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3674,7 +3712,7 @@
    "homepage_url": "https://amkor.com/kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3705,7 +3743,7 @@
    "homepage_url": "https://www.yuhan-kimberly.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3737,7 +3775,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3769,7 +3807,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3801,7 +3839,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3833,7 +3871,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3864,7 +3902,7 @@
    "homepage_url": "https://www.kakaomobility.com/",
    "detail_checked": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3895,7 +3933,7 @@
    "homepage_url": "https://www.kakaobank.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3927,7 +3965,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3958,7 +3996,7 @@
    "homepage_url": "https://kakaostyle.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3989,7 +4027,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4020,7 +4058,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4052,7 +4090,7 @@
    "homepage_url": "https://connectwave.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4083,7 +4121,7 @@
    "homepage_url": "https://www.com2us.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4115,7 +4153,7 @@
    "homepage_url": "https://www.com2us.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4146,7 +4184,7 @@
    "homepage_url": "https://www.com2us.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4178,7 +4216,7 @@
    "homepage_url": "https://www.com2us.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W49"
    ],
@@ -4209,7 +4247,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4240,7 +4278,7 @@
    "homepage_url": "https://www.pearlabyss.com/ko-KR",
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W50"
    ],
@@ -4271,7 +4309,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4302,7 +4340,7 @@
    "homepage_url": "https://www.hancom.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4333,7 +4371,7 @@
    "homepage_url": "https://hyundaifuturenet.com/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "published_weeks": [
     "2026-W48"
    ],
