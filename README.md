@@ -3,7 +3,7 @@
 링커리어·자소설닷컴에서 **신입·인턴 / IT 직군 / 대기업·중견기업·공기업** 채용 공고를 매일 모아 중복을 합치고, 매주 GitHub Issue로 발행하는 봇입니다.
 
 - 구독: **[ysl-bots/Recruit-Subscribe-IT](https://github.com/ysl-bots/Recruit-Subscribe-IT)** ← Watch
-- 이 저장소(Private): 수집·병합·발행 코드, 워크플로, 상태 데이터(`data/`). 구독자용 JSON은 구독 저장소 `data/`에 복사합니다.
+- 이 저장소: 수집·병합·발행 코드, 워크플로, 상태 데이터(`data/`). 구독자용 JSON은 구독 저장소 `data/`에 복사합니다.
 - 설계: [SPEC.md](SPEC.md) · 소스 조사: [docs/spike.md](docs/spike.md)
 
 ## 동작 방식
