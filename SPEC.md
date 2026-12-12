@@ -128,6 +128,7 @@
 | `collect.yml` | 매일 07:23 | `recruit daily` → `data/` 커밋, 구독 저장소에 `postings.json` 업로드. 이상이 있으면 이 저장소에 `alert` Issue |
 | `publish.yml` | 월 08:17 | `recruit publish` → Issue 발행, `data/` 커밋 |
 | `test.yml` | PR·push | pytest + fixture로 오프라인 파이프라인 실행 |
+| `claude-review.yml` | 팀 PR | Claude Code 자동 리뷰(구독 토큰). 기준은 `AGENTS.md` |
 
 - 세 워크플로 모두 `concurrency: recruit-state`로 상태 파일 동시 수정을 막는다.
 - 수동 실행(`workflow_dispatch`)은 기본값이 dry_run이다.
