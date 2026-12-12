@@ -38,6 +38,7 @@ IT 여부, 기업 규모, 고용형태는 봇이 따로 판정하지 않고 사�
 | 종류 | 이름 | 필수 | 설명 |
 |---|---|---|---|
 | Secret | `ISSUE_TOKEN` | ✅ | fine-grained PAT. Recruit-Subscribe-IT에 `Issues: Read and write`, `Contents: Read and write`(공개 데이터 업로드), (선택) `Administration: Read and write` |
+| Secret | `CLAUDE_CODE_OAUTH_TOKEN` | 선택 | PR 자동 리뷰(`claude-review.yml`)용 Claude 구독 토큰. `claude setup-token`으로 발급. 없으면 리뷰 job만 실패 |
 | Variable | `ISSUE_REPO` | 선택 | 기본 `ysl-bots/Recruit-Subscribe-IT` |
 
 Workflow permissions는 **Read and write**여야 상태를 커밋할 수 있습니다.
