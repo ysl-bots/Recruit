@@ -1,6 +1,6 @@
 {
  "meta": {
-  "last_collected": "2026-12-16T01:04:32+09:00",
+  "last_collected": "2026-12-16T18:52:28+09:00",
   "last_errors": {},
   "published": {
    "2026-W48": {
@@ -7237,7 +7237,7 @@
    "company": "네이버클라우드",
    "company_name": "네이버클라우드",
    "title": "[NAVER CLOUD] 한국어 LLM Agent 평가 및 연구 (체험형 인턴)",
-   "deadline": "2026-12-16",
+   "deadline": "2026-12-17",
    "deadline_type": "date",
    "start_date": null,
    "employment": "체험형 인턴",
@@ -7764,6 +7764,35 @@
    "status": "open"
   },
   {
+   "id": "07cf9a576c79",
+   "company": "유비벨록스",
+   "company_name": "유비벨록스",
+   "title": "[유비벨록스] 개발자 채용",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371597",
+     "url": "https://linkareer.com/activity/371597"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://ubivelox.saramin.co.kr/apply_site/recruit/view",
+   "homepage_url": "https://www.ubivelox.com/",
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
    "id": "134bb95ce802",
    "company": "위메이드",
    "company_name": "위메이드",
@@ -7840,6 +7869,35 @@
    "status": "open"
   },
   {
+   "id": "4724c8c447fe",
+   "company": "태웅로직스",
+   "company_name": "태웅로직스",
+   "title": "[태웅로직스] AX전략팀 신입/경력 채용",
+   "deadline": "2026-12-30",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371538",
+     "url": "https://linkareer.com/activity/371538"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://taewoong.ninehire.site/job_posting/U1uEZOdf",
+   "homepage_url": "https://taewoong.ninehire.site/job_posting/U1uEZOdf",
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
    "id": "678e7d08f9b3",
    "company": "포항산업과학연구원",
    "company_name": "포항산업과학연구원",
@@ -7862,6 +7920,35 @@
    "it_divisions": [],
    "apply_url": "https://recruit.posco.com/h22a01-front/H22A1001.html?id=758005",
    "homepage_url": "http://www.rist.re.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "a437f03deda4",
+   "company": "mg캐피탈",
+   "company_name": "MG캐피탈",
+   "title": "[MG캐피탈] 2027년 채용 연계형 인턴 채용공고",
+   "deadline": "2026-12-20",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "채용연계형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371551",
+     "url": "https://linkareer.com/activity/371551"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://www.mgcap.co.kr/",
+   "homepage_url": "https://www.mgcap.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-16",
    "last_seen": "2026-12-16",
