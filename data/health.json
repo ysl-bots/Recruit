@@ -335,6 +335,18 @@
     "jasoseol": 14
    },
    "errors": {}
+  },
+  {
+   "date": "2026-12-19",
+   "raw": {
+    "linkareer": 108,
+    "jasoseol": 13
+   },
+   "new": {
+    "linkareer": 108,
+    "jasoseol": 13
+   },
+   "errors": {}
   }
  ],
  "disabled": {},
