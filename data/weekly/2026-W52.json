@@ -1,0 +1,861 @@
+{
+ "week": "2026-W52",
+ "published": "2026-12-21",
+ "sections": {
+  "urgent": [
+   "4a08e6f651e8",
+   "368dd2ab5bf7",
+   "63d5175d835c",
+   "03f6995d68f8",
+   "4c5e96e6f8df",
+   "633bbccffe61",
+   "bcb14a7933ea",
+   "c5aafbaf5554",
+   "c5126a915048",
+   "6778f06352e5",
+   "fbb1460ff46e"
+  ],
+  "new": [
+   "18e2a7a3ab32",
+   "a437f03deda4",
+   "994b1bdb2bf5",
+   "4724c8c447fe",
+   "fc8fa8fcc9fe",
+   "fd05d7427fc7",
+   "cbf0c748a533",
+   "dcf50b1cd315",
+   "134bb95ce802",
+   "678e7d08f9b3"
+  ],
+  "rolling": [
+   "dbd3209e0d24",
+   "12607564a4cb",
+   "bb337d92879e",
+   "07cf9a576c79"
+  ]
+ },
+ "postings": [
+  {
+   "id": "4a08e6f651e8",
+   "company": "ktpm",
+   "company_name": "kt p&m",
+   "title": "2027년 상반기 신입사원 채용",
+   "deadline": "2026-12-21",
+   "deadline_type": "date",
+   "start_date": "2026-12-08",
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107561",
+     "url": "https://jasoseol.com/recruit/107561"
+    }
+   ],
+   "job_tags": [
+    "네트워크·보안·운영"
+   ],
+   "divisions": [
+    {
+     "name": "IT 정보보안",
+     "is_it": true,
+     "employment": "신입"
+    }
+   ],
+   "it_divisions": [
+    "IT 정보보안"
+   ],
+   "apply_url": "https://kt.recruiter.co.kr/career/jobs/136550",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-20",
+   "published_weeks": [
+    "2026-W51"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "368dd2ab5bf7",
+   "company": "네오플",
+   "company_name": "네오플",
+   "title": "[네오플] [던전앤파이터] 게임이벤트/유료화 기획자 (근무지: 제주본사)",
+   "deadline": "2026-12-21",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "369823",
+     "url": "https://linkareer.com/activity/369823"
+    }
+   ],
+   "job_tags": [
+    "게임개발/기획"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.nexon.com/recruit/10702?careerTypes=10&careerTypes=30",
+   "homepage_url": "https://careers.nexon.com/recruit/10580/mass?corpCodes=NO",
+   "detail_checked": true,
+   "first_seen": "2026-12-08",
+   "last_seen": "2026-12-20",
+   "published_weeks": [
+    "2026-W51"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "63d5175d835c",
+   "company": "아우모비오일렉트로닉스",
+   "company_name": "아우모비오 일렉트로닉스",
+   "title": "[아우모비오 일렉트로닉스] AUMOVIO star Internship_Software Engineer_User Experience",
+   "deadline": "2026-12-23",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "체험형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371897",
+     "url": "https://linkareer.com/activity/371897"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://jobs.aumovio.com/en/detail-page/job-detail/REF82432A-p-56a1b04dd7c861129174b362eaa9e6c8/aumovio-star-internship-software-engineer-user-experience",
+   "homepage_url": "https://www.aumovio.com/en.html",
+   "detail_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "03f6995d68f8",
+   "company": "우체국금융개발원",
+   "company_name": "우체국금융개발원",
+   "title": "[우체국금융개발원] 2027년 1차 공개채용",
+   "deadline": "2026-12-24",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "체험형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "370573",
+     "url": "https://linkareer.com/activity/370573"
+    }
+   ],
+   "job_tags": [
+    "DevOps/클라우드/보안"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://recruit.posid.or.kr/RLISTV.inbus?seq=R27001&idx=1&type=0",
+   "homepage_url": "https://www.posid.or.kr/index.do",
+   "detail_checked": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-20",
+   "published_weeks": [
+    "2026-W51"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "4c5e96e6f8df",
+   "company": "경신",
+   "company_name": "경신",
+   "title": "[경신] 2027년 해외법인 현지채용",
+   "deadline": "2026-12-27",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "370837",
+     "url": "https://linkareer.com/activity/370837"
+    }
+   ],
+   "job_tags": [
+    "IT기획/PM/PO"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://kyungshinhr.recruiter.co.kr/career/jobs/136750",
+   "homepage_url": "http://www.kyungshin.co.kr/home/main",
+   "detail_checked": true,
+   "first_seen": "2026-12-12",
+   "last_seen": "2026-12-20",
+   "published_weeks": [
+    "2026-W51"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "633bbccffe61",
+   "company": "대원강업",
+   "company_name": "대원강업",
+   "title": "2027년 상반기 대졸 신입사원 채용공고",
+   "deadline": "2026-12-27",
+   "deadline_type": "date",
+   "start_date": "2026-12-14",
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107613",
+     "url": "https://jasoseol.com/recruit/107613"
+    }
+   ],
+   "job_tags": [
+    "QA"
+   ],
+   "divisions": [
+    {
+     "name": "품질경영",
+     "is_it": true,
+     "employment": "신입"
+    }
+   ],
+   "it_divisions": [
+    "품질경영"
+   ],
+   "apply_url": "https://recruit.ehyundai.com/recruit-info/announcement/view.nhd?hireId=2026700&regCoCd=HDDWKU",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-14",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "bcb14a7933ea",
+   "company": "크래프톤",
+   "company_name": "크래프톤",
+   "title": "2027 AI FELLOWSHIP PROGRAM 참가자 모집",
+   "deadline": "2026-12-27",
+   "deadline_type": "date",
+   "start_date": "2026-12-02",
+   "employment": "인턴",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107386",
+     "url": "https://jasoseol.com/recruit/107386"
+    },
+    {
+     "source": "linkareer",
+     "source_id": "368624",
+     "url": "https://linkareer.com/activity/368624"
+    }
+   ],
+   "job_tags": [
+    "빅데이터·AI(인공지능)",
+    "서비스기획·PM",
+    "데이터엔지니어",
+    "데이터분석",
+    "AI/ML엔지니어"
+   ],
+   "divisions": [
+    {
+     "name": "AI Fellowship Program",
+     "is_it": true,
+     "employment": "인턴"
+    }
+   ],
+   "it_divisions": [
+    "AI Fellowship Program"
+   ],
+   "apply_url": "http://aifellowship.krafton.com/",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-03",
+   "last_seen": "2026-12-20",
+   "published_weeks": [
+    "2026-W50"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "c5aafbaf5554",
+   "company": "토스뱅크",
+   "company_name": "토스뱅크",
+   "title": "[토스뱅크] Data Engineer (Product)",
+   "deadline": "2026-12-27",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371887",
+     "url": "https://linkareer.com/activity/371887"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://toss.im/career/job-detail?job_id=4740827003&sub_position_id=4740827003",
+   "homepage_url": "https://www.tossbank.com/",
+   "detail_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "c5126a915048",
+   "company": "고려해운",
+   "company_name": "고려해운",
+   "title": "2027년 채용연계형 인턴 채용",
+   "deadline": "2026-12-28",
+   "deadline_type": "date",
+   "start_date": "2026-12-09",
+   "employment": "채용연계형 인턴",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107591",
+     "url": "https://jasoseol.com/recruit/107591"
+    }
+   ],
+   "job_tags": [
+    "빅데이터·AI(인공지능)",
+    "데이터분석"
+   ],
+   "divisions": [
+    {
+     "name": "DT 전략/기획",
+     "is_it": true,
+     "employment": "채용연계형 인턴"
+    },
+    {
+     "name": "AI 업무개선",
+     "is_it": true,
+     "employment": "채용연계형 인턴"
+    },
+    {
+     "name": "경영관리",
+     "is_it": true,
+     "employment": "채용연계형 인턴"
+    }
+   ],
+   "it_divisions": [
+    "DT 전략/기획",
+    "AI 업무개선",
+    "경영관리"
+   ],
+   "apply_url": "https://kmtc.recruiter.co.kr/career/home",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-09",
+   "last_seen": "2026-12-20",
+   "published_weeks": [
+    "2026-W51"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "6778f06352e5",
+   "company": "한국에너지기술연구원",
+   "company_name": "한국에너지기술연구원",
+   "title": "[한국에너지기술연구원] 2026년도 제3차 신규직원 채용(연구직)",
+   "deadline": "2026-12-28",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "370565",
+     "url": "https://linkareer.com/activity/370565"
+    }
+   ],
+   "job_tags": [
+    "AI/ML엔지니어"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://kier.fairy.im/announcement/detail/21",
+   "homepage_url": "https://www.kier.re.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-20",
+   "published_weeks": [
+    "2026-W51"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "fbb1460ff46e",
+   "company": "한국에너지기술연구원",
+   "company_name": "한국에너지기술연구원",
+   "title": "[한국에너지기술연구원] 2026년도 제3차 신규직원 채용 공고(기술직/행정직)",
+   "deadline": "2026-12-28",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "370569",
+     "url": "https://linkareer.com/activity/370569"
+    }
+   ],
+   "job_tags": [
+    "QA/기술지원"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://kier.fairy.im/announcement",
+   "homepage_url": "https://www.kier.re.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-20",
+   "published_weeks": [
+    "2026-W51"
+   ],
+   "status": "open"
+  },
+  {
+   "id": "18e2a7a3ab32",
+   "company": "mg캐피탈",
+   "company_name": "MG캐피탈",
+   "title": "2027년 채용연계형 인턴 채용",
+   "deadline": "2026-12-20",
+   "deadline_type": "date",
+   "start_date": "2026-12-16",
+   "employment": "채용연계형 인턴",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107661",
+     "url": "https://jasoseol.com/recruit/107661"
+    }
+   ],
+   "job_tags": [
+    "응용프로그래머",
+    "네트워크·보안·운영",
+    "SW·솔루션·ERP",
+    "서비스기획·PM",
+    "서버·백엔드개발"
+   ],
+   "divisions": [
+    {
+     "name": "디지털(IT) - 기획",
+     "is_it": true,
+     "employment": "채용연계형 인턴"
+    },
+    {
+     "name": "디지털(IT) - 개발",
+     "is_it": true,
+     "employment": "채용연계형 인턴"
+    }
+   ],
+   "it_divisions": [
+    "디지털(IT) - 기획",
+    "디지털(IT) - 개발"
+   ],
+   "apply_url": "https://www.mgcap.co.kr/",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "a437f03deda4",
+   "company": "mg캐피탈",
+   "company_name": "MG캐피탈",
+   "title": "[MG캐피탈] 2027년 채용 연계형 인턴 채용공고",
+   "deadline": "2026-12-20",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "채용연계형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371551",
+     "url": "https://linkareer.com/activity/371551"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://www.mgcap.co.kr/",
+   "homepage_url": "https://www.mgcap.co.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "994b1bdb2bf5",
+   "company": "행정안전부",
+   "company_name": "행정안전부",
+   "title": "[행정안전부] 체험형 인턴(행정,홍보 등) 채용",
+   "deadline": "2026-12-29",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "체험형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "372274",
+     "url": "https://linkareer.com/activity/372274"
+    }
+   ],
+   "job_tags": [
+    "IT/개발",
+    "데이터분석"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://www.2030db.go.kr/user/youthIntern/selectYouthInternDetail.do?youthId=INTERN_0000000052100",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "4724c8c447fe",
+   "company": "태웅로직스",
+   "company_name": "태웅로직스",
+   "title": "[태웅로직스] AX전략팀 신입/경력 채용",
+   "deadline": "2026-12-30",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371538",
+     "url": "https://linkareer.com/activity/371538"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://taewoong.ninehire.site/job_posting/U1uEZOdf",
+   "homepage_url": "https://taewoong.ninehire.site/job_posting/U1uEZOdf",
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "fc8fa8fcc9fe",
+   "company": "gc녹십자",
+   "company_name": "GC녹십자",
+   "title": "2027년 상반기 채용전제형 인턴 및 1Q 경력직 채용",
+   "deadline": "2027-01-03",
+   "deadline_type": "date",
+   "start_date": "2026-12-17",
+   "employment": "채용연계형 인턴",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107684",
+     "url": "https://jasoseol.com/recruit/107684"
+    }
+   ],
+   "job_tags": [
+    "서비스기획·PM"
+   ],
+   "divisions": [
+    {
+     "name": "AX Product Manager",
+     "is_it": true,
+     "employment": "채용연계형 인턴"
+    }
+   ],
+   "it_divisions": [
+    "AX Product Manager"
+   ],
+   "apply_url": "https://recruit.gccorp.com/kor/recruit/list",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2026-12-17",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "fd05d7427fc7",
+   "company": "lg전자",
+   "company_name": "LG전자",
+   "title": "[LG전자] [CHO부문] 체험형(채용비연계형) 대학생 인턴 _ 채용브랜딩 / HR AX",
+   "deadline": "2027-01-03",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "체험형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371172",
+     "url": "https://linkareer.com/activity/371172"
+    }
+   ],
+   "job_tags": [
+    "프론트엔드개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://careers.lg.com/apply/detail?id=1002500",
+   "homepage_url": "https://www.lge.co.kr/home",
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "cbf0c748a533",
+   "company": "위메이드",
+   "company_name": "위메이드",
+   "title": "[위메이드엑스알] 컨텐츠 기획 (체험형 인턴)",
+   "deadline": "2027-01-13",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "체험형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371118",
+     "url": "https://linkareer.com/activity/371118"
+    }
+   ],
+   "job_tags": [
+    "게임개발/기획"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://recruit.wemade.com/job_posting/p5M7Xnbh",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "dcf50b1cd315",
+   "company": "위메이드",
+   "company_name": "위메이드",
+   "title": "[위메이드엑스알] 시스템 기획 (체험형 인턴)",
+   "deadline": "2027-01-13",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "체험형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371117",
+     "url": "https://linkareer.com/activity/371117"
+    }
+   ],
+   "job_tags": [
+    "게임개발/기획"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://recruit.wemade.com/job_posting/Q5vQuaSA",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "134bb95ce802",
+   "company": "위메이드",
+   "company_name": "위메이드",
+   "title": "[위메이드엑스알] AI 엔지니어 (체험형 인턴)",
+   "deadline": "2027-01-14",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "체험형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371220",
+     "url": "https://linkareer.com/activity/371220"
+    }
+   ],
+   "job_tags": [
+    "AI/ML엔지니어"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://recruit.wemade.com/job_posting/mTHScAG8",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "678e7d08f9b3",
+   "company": "포항산업과학연구원",
+   "company_name": "포항산업과학연구원",
+   "title": "[포항산업과학연구원] 2026년 하반기 수시 RIST 행정직 채용",
+   "deadline": "2027-01-18",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371124",
+     "url": "https://linkareer.com/activity/371124"
+    }
+   ],
+   "job_tags": [
+    "AI/ML엔지니어"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://recruit.posco.com/h22a01-front/H22A1001.html?id=758005",
+   "homepage_url": "http://www.rist.re.kr/",
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "dbd3209e0d24",
+   "company": "asml",
+   "company_name": "ASML",
+   "title": "[ASML] Brion PWC FAE (Field Applicaiton Engineer)",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "372301",
+     "url": "https://linkareer.com/activity/372301"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://asml.wd3.myworkdayjobs.com/ASMLEXT1/job/Icheon-Korea/Brion-SK-hynix-PWC-FAE_J-00360582",
+   "homepage_url": "https://www.asml.com/en",
+   "detail_checked": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "12607564a4cb",
+   "company": "다음",
+   "company_name": "다음",
+   "title": "[주식회사 다음] 다음 카페·티스토리 서비스 개발자",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "372047",
+     "url": "https://linkareer.com/activity/372047"
+    }
+   ],
+   "job_tags": [
+    "백엔드/서버개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://career.daumcorp.com/job_posting/jErITmQH",
+   "homepage_url": "https://daumcorp.com/",
+   "detail_checked": true,
+   "first_seen": "2026-12-18",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "bb337d92879e",
+   "company": "비바리퍼블리카",
+   "company_name": "비바리퍼블리카",
+   "title": "[토스] Data Scientist (Ads Marketplace)",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "372162",
+     "url": "https://linkareer.com/activity/372162"
+    }
+   ],
+   "job_tags": [
+    "데이터분석"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://toss.im/career/job-detail?job_id=8237516003",
+   "homepage_url": "https://toss.im/career/job-detail?job_id=8196377003&sub_position_id=7925470003&company=%ED%86%A0%EC%8A%A4",
+   "detail_checked": true,
+   "first_seen": "2026-12-19",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "07cf9a576c79",
+   "company": "유비벨록스",
+   "company_name": "유비벨록스",
+   "title": "[유비벨록스] 개발자 채용",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "371597",
+     "url": "https://linkareer.com/activity/371597"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://ubivelox.saramin.co.kr/apply_site/recruit/view",
+   "homepage_url": "https://www.ubivelox.com/",
+   "detail_checked": true,
+   "first_seen": "2026-12-16",
+   "last_seen": "2026-12-20",
+   "published_weeks": [],
+   "status": "open"
+  }
+ ]
+}
