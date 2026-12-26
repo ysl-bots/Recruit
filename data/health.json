@@ -1,18 +1,6 @@
 {
  "days": [
   {
-   "date": "2026-11-26",
-   "raw": {
-    "linkareer": 113,
-    "jasoseol": 19
-   },
-   "new": {
-    "linkareer": 113,
-    "jasoseol": 19
-   },
-   "errors": {}
-  },
-  {
    "date": "2026-11-27",
    "raw": {
     "linkareer": 114,
@@ -350,6 +338,18 @@
   },
   {
    "date": "2026-12-25",
+   "raw": {
+    "linkareer": 121,
+    "jasoseol": 16
+   },
+   "new": {
+    "linkareer": 121,
+    "jasoseol": 16
+   },
+   "errors": {}
+  },
+  {
+   "date": "2026-12-26",
    "raw": {
     "linkareer": 121,
     "jasoseol": 16
