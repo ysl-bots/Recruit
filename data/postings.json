@@ -1,759 +1,7 @@
 {
- "updated": "2026-12-31T11:49:38+09:00",
- "count": 132,
+ "updated": "2027-01-01T11:49:07+09:00",
+ "count": 120,
  "postings": [
-  {
-   "id": "530751bb5cec",
-   "company": "kt나스미디어",
-   "company_name": "KT나스미디어",
-   "title": "[KT나스미디어] 2026년 12월 kt nasmedia 채용 (채용 시 마감)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "368301",
-     "url": "https://linkareer.com/activity/368301"
-    }
-   ],
-   "job_tags": [
-    "IT기획/PM/PO"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://recruit.kt.com/careers/274051",
-   "homepage_url": "https://www.nasmedia.co.kr/",
-   "detail_checked": true,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W50",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "f624c5dcdde2",
-   "company": "lx인터내셔널",
-   "company_name": "LX인터내셔널",
-   "title": "[LX인터내셔널] 2026년 신입사원 상시 채용 (인재 Pool)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "채용연계형 인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "294157",
-     "url": "https://linkareer.com/activity/294157"
-    }
-   ],
-   "job_tags": [
-    "시스템/ERP개발",
-    "DevOps/클라우드/보안",
-    "IT기획/PM/PO"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://apply.lxcareers.com/app/job/RetrieveJobNoticesDetail.rpi?jobNoticeId=16576",
-   "homepage_url": "https://www.lxinternational.com/",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "5136e41ccdfe",
-   "company": "skon",
-   "company_name": "SK ON",
-   "title": "[SK ON] Knowledge Graph Engineer 채용 (제조 Ontology)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "368342",
-     "url": "https://linkareer.com/activity/368342"
-    }
-   ],
-   "job_tags": [
-    "AI/ML엔지니어"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://www.skcareers.com/Recruit/Detail/R262539",
-   "homepage_url": null,
-   "detail_checked": true,
-   "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W50",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "5562fd60e478",
-   "company": "다인정공",
-   "company_name": "다인정공",
-   "title": "[다인정공] [신입/경력] 로봇자동화부문 자동화제어 담당자 모집 공고",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "314968",
-     "url": "https://linkareer.com/activity/314968"
-    }
-   ],
-   "job_tags": [
-    "IT/개발"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://dine09.career.greetinghr.com/ko/o/200750",
-   "homepage_url": "https://www.dine.co.kr/kr/",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "fbf99c3b0cde",
-   "company": "더존비즈온",
-   "company_name": "더존비즈온",
-   "title": "[ERP컨설팅] 더존비즈온 ERP(Amaranth 10) 구축 컨설턴트 인턴 채용",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "373080",
-     "url": "https://linkareer.com/activity/373080"
-    }
-   ],
-   "job_tags": [
-    "시스템/ERP개발",
-    "IT기획/PM/PO"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://recruit.douzone.com/",
-   "homepage_url": "https://recruit.douzone.com/",
-   "detail_checked": true,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "29eac88bc2a8",
-   "company": "안랩",
-   "company_name": "안랩",
-   "title": "[안랩] SW개발(Linux)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "316655",
-     "url": "https://linkareer.com/activity/316655"
-    }
-   ],
-   "job_tags": [
-    "백엔드/서버개발",
-    "DevOps/클라우드/보안"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://ahnlab.recruiter.co.kr/career/jobs/99891",
-   "homepage_url": "https://ahnlab.recruiter.co.kr/career/home",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "5567098d8c70",
-   "company": "안랩",
-   "company_name": "안랩",
-   "title": "[안랩] 보안 분석",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "316650",
-     "url": "https://linkareer.com/activity/316650"
-    }
-   ],
-   "job_tags": [
-    "DevOps/클라우드/보안"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://ahnlab.recruiter.co.kr/career/jobs/107408",
-   "homepage_url": null,
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "58301a89ab55",
-   "company": "안랩",
-   "company_name": "안랩",
-   "title": "[안랩] [신입/경력] Web 개발",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "350008",
-     "url": "https://linkareer.com/activity/350008"
-    }
-   ],
-   "job_tags": [
-    "프론트엔드개발",
-    "백엔드/서버개발",
-    "시스템/ERP개발"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://ahnlab.recruiter.co.kr/career/jobs/99903",
-   "homepage_url": "https://www.ahnlab.com/ko",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "808ad95f23e0",
-   "company": "안랩",
-   "company_name": "안랩",
-   "title": "[안랩] [신입/경력] SW개발(Cloud)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "350013",
-     "url": "https://linkareer.com/activity/350013"
-    }
-   ],
-   "job_tags": [
-    "DevOps/클라우드/보안"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://ahnlab.recruiter.co.kr/career/jobs/127951",
-   "homepage_url": "https://www.ahnlab.com/ko",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "f69b8ee0de23",
-   "company": "안랩",
-   "company_name": "안랩",
-   "title": "[안랩] Web 개발",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "316661",
-     "url": "https://linkareer.com/activity/316661"
-    }
-   ],
-   "job_tags": [
-    "백엔드/서버개발"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://ahnlab.recruiter.co.kr/career/jobs/99903",
-   "homepage_url": "https://ahnlab.recruiter.co.kr/career/home",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "099e6eb3a46e",
-   "company": "웹젠",
-   "company_name": "웹젠",
-   "title": "[웹젠] AI 마케팅 디자이너(신입/경력)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "채용연계형 인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "332948",
-     "url": "https://linkareer.com/activity/332948"
-    }
-   ],
-   "job_tags": [
-    "AI/ML엔지니어"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://webzen.recruiter.co.kr/career/jobs/120816",
-   "homepage_url": "https://www.webzen.co.kr/",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "5332f831572f",
-   "company": "웹젠",
-   "company_name": "웹젠",
-   "title": "[웹젠] [Metin1] 게임기획(신입/경력)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "채용연계형 인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "332971",
-     "url": "https://linkareer.com/activity/332971"
-    }
-   ],
-   "job_tags": [
-    "게임개발/기획"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://webzen.recruiter.co.kr/career/jobs/120593",
-   "homepage_url": "https://www.webzen.co.kr/",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "d35426f8dae8",
-   "company": "웹젠",
-   "company_name": "웹젠",
-   "title": "[웹젠] 로컬라이제이션(튀르키예어) (신입/경력)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "332938",
-     "url": "https://linkareer.com/activity/332938"
-    }
-   ],
-   "job_tags": [
-    "게임개발/기획"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://webzen.recruiter.co.kr/career/jobs/120818",
-   "homepage_url": "https://www.webzen.co.kr/",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "fe4e07ecff9a",
-   "company": "웹젠",
-   "company_name": "웹젠",
-   "title": "[웹젠] 로컬라이제이션(영어) (신입/경력)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "332934",
-     "url": "https://linkareer.com/activity/332934"
-    }
-   ],
-   "job_tags": [
-    "게임개발/기획"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://webzen.recruiter.co.kr/career/jobs/120822",
-   "homepage_url": "https://www.webzen.co.kr/",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "75415fabc372",
-   "company": "웹젠레드스타",
-   "company_name": "웹젠레드스타",
-   "title": "[웹젠레드스타] [신규 Project G] 클라이언트 (신입/경력)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "채용연계형 인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "332977",
-     "url": "https://linkareer.com/activity/332977"
-    }
-   ],
-   "job_tags": [
-    "게임개발/기획"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://webzen.recruiter.co.kr/career/jobs/120439",
-   "homepage_url": "https://www.webzen.co.kr/",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "0d4152cc281c",
-   "company": "웹젠크레빅스",
-   "company_name": "웹젠크레빅스",
-   "title": "[웹젠크레빅스] 서버(신입/경력)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "채용연계형 인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "332950",
-     "url": "https://linkareer.com/activity/332950"
-    }
-   ],
-   "job_tags": [
-    "게임개발/기획"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://webzen.recruiter.co.kr/career/jobs/120466",
-   "homepage_url": "https://www.webzen.co.kr/",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "344c7e399fb5",
-   "company": "이노션",
-   "company_name": "이노션",
-   "title": "웹 서비스 기획 (상시채용 인재풀)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": "2026-10-15",
-   "employment": "인턴",
-   "sources": [
-    {
-     "source": "jasoseol",
-     "source_id": "106741",
-     "url": "https://jasoseol.com/recruit/106741"
-    }
-   ],
-   "job_tags": [
-    "서비스기획·PM"
-   ],
-   "divisions": [
-    {
-     "name": "웹 서비스 기획",
-     "is_it": true,
-     "employment": "인턴"
-    }
-   ],
-   "it_divisions": [
-    "웹 서비스 기획"
-   ],
-   "apply_url": "https://innocean.recruiter.co.kr/career/jobs/122494",
-   "homepage_url": null,
-   "detail_checked": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "45d958873aae",
-   "company": "이노션",
-   "company_name": "이노션",
-   "title": "웹/앱 전략·운영 (상시채용 인재풀)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": "2026-10-15",
-   "employment": "인턴",
-   "sources": [
-    {
-     "source": "jasoseol",
-     "source_id": "106743",
-     "url": "https://jasoseol.com/recruit/106743"
-    },
-    {
-     "source": "linkareer",
-     "source_id": "357183",
-     "url": "https://linkareer.com/activity/357183"
-    }
-   ],
-   "job_tags": [
-    "서비스기획·PM",
-    "IT/개발"
-   ],
-   "divisions": [
-    {
-     "name": "웹/앱 전략·운영",
-     "is_it": true,
-     "employment": "인턴"
-    }
-   ],
-   "it_divisions": [
-    "웹/앱 전략·운영"
-   ],
-   "apply_url": "https://innocean.recruiter.co.kr/career/jobs/122545",
-   "homepage_url": null,
-   "detail_checked": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "dbc162702984",
-   "company": "이노션",
-   "company_name": "이노션",
-   "title": "앱 서비스 기획 (상시채용 인재풀)",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": "2026-10-15",
-   "employment": "인턴",
-   "sources": [
-    {
-     "source": "jasoseol",
-     "source_id": "106748",
-     "url": "https://jasoseol.com/recruit/106748"
-    },
-    {
-     "source": "linkareer",
-     "source_id": "357245",
-     "url": "https://linkareer.com/activity/357245"
-    }
-   ],
-   "job_tags": [
-    "서비스기획·PM",
-    "IT/개발"
-   ],
-   "divisions": [
-    {
-     "name": "앱 서비스 기획",
-     "is_it": true,
-     "employment": "인턴"
-    }
-   ],
-   "it_divisions": [
-    "앱 서비스 기획"
-   ],
-   "apply_url": "https://innocean.recruiter.co.kr/career/jobs/122543",
-   "homepage_url": null,
-   "detail_checked": false,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "012b797d8ef5",
-   "company": "주택도시보증공사",
-   "company_name": "주택도시보증공사",
-   "title": "[주택도시보증공사] 2027년 상반기 체험형 청년인턴",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "체험형 인턴",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "372991",
-     "url": "https://linkareer.com/activity/372991"
-    }
-   ],
-   "job_tags": [
-    "AI/ML엔지니어"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://khug.kpcice.kr/Include/PackageAppo.html?rRound=7",
-   "homepage_url": "https://www.khug.or.kr/index.jsp",
-   "detail_checked": true,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "e681ba2c17b9",
-   "company": "주택도시보증공사hug",
-   "company_name": "주택도시보증공사(HUG)",
-   "title": "2027년 상반기 체험형 청년인턴 채용",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": "2026-12-22",
-   "employment": "체험형 인턴",
-   "sources": [
-    {
-     "source": "jasoseol",
-     "source_id": "107750",
-     "url": "https://jasoseol.com/recruit/107750"
-    }
-   ],
-   "job_tags": [
-    "빅데이터·AI(인공지능)"
-   ],
-   "divisions": [
-    {
-     "name": "AI (부산)",
-     "is_it": true,
-     "employment": "체험형 인턴"
-    }
-   ],
-   "it_divisions": [
-    "AI (부산)"
-   ],
-   "apply_url": "https://khug.kpcice.kr/Include/PackageAppo.html?rRound=7",
-   "homepage_url": null,
-   "detail_checked": false,
-   "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W53"
-   ],
-   "status": "open"
-  },
-  {
-   "id": "99a357328dcf",
-   "company": "코텍",
-   "company_name": "코텍",
-   "title": "[코텍] FW개발(신입) 담당자 모집",
-   "deadline": "2026-12-31",
-   "deadline_type": "date",
-   "start_date": null,
-   "employment": "신입",
-   "sources": [
-    {
-     "source": "linkareer",
-     "source_id": "344794",
-     "url": "https://linkareer.com/activity/344794"
-    }
-   ],
-   "job_tags": [
-    "시스템/ERP개발",
-    "QA/기술지원"
-   ],
-   "divisions": null,
-   "it_divisions": [],
-   "apply_url": "https://kortek.career.greetinghr.com/ko/o/231988",
-   "homepage_url": "https://www.kortek.co.kr/kor/index.do",
-   "detail_checked": true,
-   "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
-   "published_weeks": [
-    "2026-W48",
-    "2026-W53"
-   ],
-   "status": "open"
-  },
   {
    "id": "fc8fa8fcc9fe",
    "company": "gc녹십자",
@@ -787,7 +35,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-17",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52",
     "2026-W53"
@@ -819,7 +67,7 @@
    "homepage_url": "https://www.lge.co.kr/home",
    "detail_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52",
     "2026-W53"
@@ -852,7 +100,7 @@
    "homepage_url": "https://www.ltml.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -883,7 +131,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W50",
     "2026-W53"
@@ -915,7 +163,7 @@
    "homepage_url": "https://www.naverlabs.com/",
    "detail_checked": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -954,7 +202,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -985,7 +233,7 @@
    "homepage_url": "https://www.infac.com/",
    "detail_checked": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1016,7 +264,7 @@
    "homepage_url": "https://www.shinhansec.com/",
    "detail_checked": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1047,7 +295,7 @@
    "homepage_url": "https://www.ildong.com/kor/main/main.id",
    "detail_checked": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1100,7 +348,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1138,7 +386,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1169,7 +417,7 @@
    "homepage_url": "https://www.kakaobank.com/",
    "detail_checked": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1200,7 +448,7 @@
    "homepage_url": "https://www.lguplus.com/",
    "detail_checked": true,
    "first_seen": "2026-12-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1248,7 +496,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1277,7 +525,7 @@
    "homepage_url": "https://www.koenergy.kr/kosep/fr/main.do",
    "detail_checked": true,
    "first_seen": "2026-12-23",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1316,7 +564,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1347,7 +595,7 @@
    "homepage_url": "https://www.sema.or.kr/sema/main/main.do",
    "detail_checked": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1403,7 +651,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1434,7 +682,7 @@
    "homepage_url": "https://vinegroup.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48",
     "2026-W49"
@@ -1510,7 +758,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1541,7 +789,7 @@
    "homepage_url": "https://www.hf.go.kr/ko/index.do",
    "detail_checked": true,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1582,7 +830,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1615,7 +863,7 @@
    "homepage_url": "https://www.yokogawa.com/kr/",
    "detail_checked": true,
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1644,10 +892,40 @@
    "homepage_url": "https://www.yura.co.kr/company/sub01.jsp",
    "detail_checked": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
+   "status": "open"
+  },
+  {
+   "id": "1f9e339e49b8",
+   "company": "태웅로직스",
+   "company_name": "태웅로직스",
+   "title": "[태웅로직스] AX전략팀 신입/경력 채용",
+   "deadline": "2027-01-10",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "374923",
+     "url": "https://linkareer.com/activity/374923"
+    }
+   ],
+   "job_tags": [
+    "AI/ML엔지니어",
+    "IT기획/PM/PO"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://taewoong.ninehire.site/job_posting/U1uEZOdf",
+   "homepage_url": "https://taewoong.ninehire.site/job_posting/U1uEZOdf",
+   "detail_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
    "status": "open"
   },
   {
@@ -1676,7 +954,57 @@
    "homepage_url": "https://www.kongsbergmaritime.com/",
    "detail_checked": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "62321f09568b",
+   "company": "cj메조미디어",
+   "company_name": "CJ메조미디어",
+   "title": "27년 신입사원 수시채용",
+   "deadline": "2027-01-11",
+   "deadline_type": "date",
+   "start_date": "2026-12-31",
+   "employment": "인턴",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107864",
+     "url": "https://jasoseol.com/recruit/107864"
+    },
+    {
+     "source": "linkareer",
+     "source_id": "374917",
+     "url": "https://linkareer.com/activity/374917"
+    }
+   ],
+   "job_tags": [
+    "서비스기획·PM",
+    "서버·백엔드개발",
+    "백엔드/서버개발"
+   ],
+   "divisions": [
+    {
+     "name": "[CJ메조미디어] 서비스 기획",
+     "is_it": true,
+     "employment": "인턴"
+    },
+    {
+     "name": "[CJ메조미디어] 백엔드 개발",
+     "is_it": true,
+     "employment": "인턴"
+    }
+   ],
+   "it_divisions": [
+    "[CJ메조미디어] 서비스 기획",
+    "[CJ메조미디어] 백엔드 개발"
+   ],
+   "apply_url": "https://recruit.cjmezzomedia.com/",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1767,7 +1095,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1804,7 +1132,7 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1833,7 +1161,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1862,7 +1190,7 @@
    "homepage_url": "https://navercloudcorp.com/ko/",
    "detail_checked": true,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -1894,7 +1222,7 @@
    "homepage_url": "https://www.kcesi.or.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-12-31",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1923,7 +1251,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52"
    ],
@@ -1962,7 +1290,36 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-14",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "6e4bf743769a",
+   "company": "세종학당재단",
+   "company_name": "세종학당재단",
+   "title": "[세종학당재단] 2027년 상반기 직원 채용 공고",
+   "deadline": "2027-01-14",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "374933",
+     "url": "https://linkareer.com/activity/374933"
+    }
+   ],
+   "job_tags": [
+    "DevOps/클라우드/보안"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://ksif.fairyhr.com/announcement/detail/16",
+   "homepage_url": "https://www.ksif.or.kr/intro.do",
+   "detail_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -1991,7 +1348,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52"
    ],
@@ -2022,7 +1379,7 @@
    "homepage_url": "https://www.kakaobank.com/",
    "detail_checked": true,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -2082,7 +1439,44 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "18683a056384",
+   "company": "하마마츠포토닉스코리아",
+   "company_name": "하마마츠포토닉스코리아",
+   "title": "2027년도 신입/경력사원 공개 채용",
+   "deadline": "2027-01-17",
+   "deadline_type": "date",
+   "start_date": "2027-01-01",
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "jasoseol",
+     "source_id": "107836",
+     "url": "https://jasoseol.com/recruit/107836"
+    }
+   ],
+   "job_tags": [
+    "QA"
+   ],
+   "divisions": [
+    {
+     "name": "[품질관리부] QC파트",
+     "is_it": true,
+     "employment": "신입"
+    }
+   ],
+   "it_divisions": [
+    "[품질관리부] QC파트"
+   ],
+   "apply_url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50617415?positionId=0SPCVP095ST7T",
+   "homepage_url": null,
+   "detail_checked": false,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -2111,7 +1505,7 @@
    "homepage_url": "http://www.rist.re.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52"
    ],
@@ -2150,10 +1544,39 @@
    "homepage_url": null,
    "detail_checked": false,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
+   "status": "open"
+  },
+  {
+   "id": "95bfe6dc1b25",
+   "company": "에프앤에프",
+   "company_name": "에프앤에프",
+   "title": "[에프앤에프] 디지털본부 AI & Backend 개발자 인턴 채용",
+   "deadline": "2027-01-24",
+   "deadline_type": "date",
+   "start_date": null,
+   "employment": "채용연계형 인턴",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "374898",
+     "url": "https://linkareer.com/activity/374898"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://fnf.recruiter.co.kr/career/jobs/138937",
+   "homepage_url": "https://www.fnf.co.kr/",
+   "detail_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
    "status": "open"
   },
   {
@@ -2186,7 +1609,7 @@
    "homepage_url": "https://www.ubivelox.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2222,7 +1645,7 @@
    "homepage_url": "https://www.npc.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2253,7 +1676,7 @@
    "homepage_url": "https://www.asml.com/en",
    "detail_checked": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52"
    ],
@@ -2284,7 +1707,7 @@
    "homepage_url": "https://corp.oliveyoung.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2315,7 +1738,7 @@
    "homepage_url": "https://www.evsis.co.kr",
    "detail_checked": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -2344,7 +1767,7 @@
    "homepage_url": "http://fine-tech.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2375,7 +1798,7 @@
    "homepage_url": "https://ipecs.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W51"
    ],
@@ -2408,7 +1831,7 @@
    "homepage_url": "https://www.jype.com/ko",
    "detail_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W51"
    ],
@@ -2439,7 +1862,7 @@
    "homepage_url": "http://www.kwinternational.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2470,7 +1893,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2501,7 +1924,7 @@
    "homepage_url": "https://www.lgresearch.ai/",
    "detail_checked": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -2531,7 +1954,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2563,7 +1986,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2595,7 +2018,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2628,7 +2051,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2659,7 +2082,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2690,7 +2113,7 @@
    "homepage_url": "https://www.lgbr.co.kr/index.do",
    "detail_checked": true,
    "first_seen": "2026-12-01",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W50"
    ],
@@ -2721,7 +2144,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2752,7 +2175,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -2783,7 +2206,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-22",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -2814,7 +2237,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2845,7 +2268,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -2876,7 +2299,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-03",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W50"
    ],
@@ -2907,7 +2330,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W50"
    ],
@@ -2938,7 +2361,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W51"
    ],
@@ -2969,7 +2392,7 @@
    "homepage_url": "http://www.samkee.com/eng/main/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3000,7 +2423,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3031,7 +2454,7 @@
    "homepage_url": "https://www.veryj.com",
    "detail_checked": true,
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W51"
    ],
@@ -3063,7 +2486,7 @@
    "homepage_url": "https://www.gwebscorp.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3094,7 +2517,7 @@
    "homepage_url": "https://www.neowiz.com",
    "detail_checked": true,
    "first_seen": "2026-11-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3125,7 +2548,7 @@
    "homepage_url": "https://www.neowiz.com",
    "detail_checked": true,
    "first_seen": "2026-12-29",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -3155,7 +2578,7 @@
    "homepage_url": "https://company.nexon.com/ko/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3186,7 +2609,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3217,7 +2640,7 @@
    "homepage_url": "https://www.3ds.com/ko/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3248,7 +2671,7 @@
    "homepage_url": "https://daumcorp.com/",
    "detail_checked": true,
    "first_seen": "2026-12-18",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52"
    ],
@@ -3279,7 +2702,7 @@
    "homepage_url": "https://www.dorco.co.kr/kor/main/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3310,7 +2733,7 @@
    "homepage_url": "https://www.dktechin.com/",
    "detail_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W51"
    ],
@@ -3341,7 +2764,7 @@
    "homepage_url": "https://www.linenextcorp.com/company?company=Korea",
    "detail_checked": true,
    "first_seen": "2026-12-24",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -3372,7 +2795,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3403,7 +2826,7 @@
    "homepage_url": "https://toss.im/career/job-detail?job_id=8196377003&sub_position_id=7925470003&company=%ED%86%A0%EC%8A%A4",
    "detail_checked": true,
    "first_seen": "2026-12-19",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52"
    ],
@@ -3434,7 +2857,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -3463,7 +2886,152 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-12-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "6fff409f7bc4",
+   "company": "비바리퍼블리카",
+   "company_name": "비바리퍼블리카",
+   "title": "[토스] ML Engineer (Commerce Recommendation)",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "374828",
+     "url": "https://linkareer.com/activity/374828"
+    }
+   ],
+   "job_tags": [
+    "AI/ML엔지니어"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://toss.im/career/job-detail?job_id=6543801003",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "af9883766864",
+   "company": "비바리퍼블리카",
+   "company_name": "비바리퍼블리카",
+   "title": "[토스] ML Engineer (Catalog)",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "374824",
+     "url": "https://linkareer.com/activity/374824"
+    }
+   ],
+   "job_tags": [
+    "AI/ML엔지니어"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://toss.im/career/job-detail?job_id=7997231003",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "88c0d676f332",
+   "company": "비바리퍼블리카",
+   "company_name": "비바리퍼블리카",
+   "title": "[토스] Data Analytics Engineer (DW)",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "374821",
+     "url": "https://linkareer.com/activity/374821"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://toss.im/career/job-detail?job_id=7818488003",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "7daa7dd226a7",
+   "company": "비바리퍼블리카",
+   "company_name": "비바리퍼블리카",
+   "title": "[토스] Data Analytics Engineer (DW/Global)",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "374817",
+     "url": "https://linkareer.com/activity/374817"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://toss.im/career/job-detail?job_id=7985496003",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "published_weeks": [],
+   "status": "open"
+  },
+  {
+   "id": "fd523a5dd630",
+   "company": "비바리퍼블리카",
+   "company_name": "비바리퍼블리카",
+   "title": "[토스] Data Analytics Engineer (Platform)",
+   "deadline": null,
+   "deadline_type": "until_filled",
+   "start_date": null,
+   "employment": "신입",
+   "sources": [
+    {
+     "source": "linkareer",
+     "source_id": "374814",
+     "url": "https://linkareer.com/activity/374814"
+    }
+   ],
+   "job_tags": [
+    "IT/개발"
+   ],
+   "divisions": null,
+   "it_divisions": [],
+   "apply_url": "https://toss.im/career/job-detail?job_id=7901191003",
+   "homepage_url": null,
+   "detail_checked": true,
+   "first_seen": "2027-01-01",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -3493,7 +3061,7 @@
    "homepage_url": "https://sambomotors.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3524,7 +3092,7 @@
    "homepage_url": "https://roundsquare.ai/",
    "detail_checked": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3555,7 +3123,7 @@
    "homepage_url": "https://roundsquare.ai/",
    "detail_checked": true,
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3587,7 +3155,7 @@
    "homepage_url": "https://www.pwc.com/kr/ko.html",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3618,7 +3186,7 @@
    "homepage_url": "https://amkor.com/kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3649,7 +3217,7 @@
    "homepage_url": "https://www.ubivelox.com/",
    "detail_checked": true,
    "first_seen": "2026-12-16",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W52"
    ],
@@ -3681,7 +3249,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3713,7 +3281,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3745,7 +3313,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3777,7 +3345,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-11-27",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3808,7 +3376,7 @@
    "homepage_url": "https://www.kakaocorp.com/page/",
    "detail_checked": true,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -3839,7 +3407,7 @@
    "homepage_url": "https://www.kakaomobility.com/",
    "detail_checked": true,
    "first_seen": "2026-11-26",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -3870,7 +3438,7 @@
    "homepage_url": "https://www.kakaomobility.com/",
    "detail_checked": true,
    "first_seen": "2026-12-25",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W53"
    ],
@@ -3901,7 +3469,7 @@
    "homepage_url": "https://www.kakaobank.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3933,7 +3501,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3964,7 +3532,7 @@
    "homepage_url": "https://kakaostyle.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -3995,7 +3563,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4026,7 +3594,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4058,7 +3626,7 @@
    "homepage_url": "https://connectwave.co.kr/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4089,7 +3657,7 @@
    "homepage_url": "https://www.com2us.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4120,7 +3688,7 @@
    "homepage_url": "https://www.com2us.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4152,7 +3720,7 @@
    "homepage_url": "https://www.com2us.com/ko",
    "detail_checked": true,
    "first_seen": "2026-11-30",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W49"
    ],
@@ -4183,7 +3751,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4215,7 +3783,7 @@
    "homepage_url": "https://www.cloocus.com/",
    "detail_checked": true,
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -4244,7 +3812,7 @@
    "homepage_url": "https://www.cloocus.com/",
    "detail_checked": true,
    "first_seen": "2026-12-28",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [],
    "status": "open"
   },
@@ -4273,7 +3841,7 @@
    "homepage_url": "https://www.tossbank.com/",
    "detail_checked": true,
    "first_seen": "2026-12-09",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W51"
    ],
@@ -4304,7 +3872,7 @@
    "homepage_url": "https://www.tossbank.com/",
    "detail_checked": true,
    "first_seen": "2026-12-10",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W51"
    ],
@@ -4335,7 +3903,7 @@
    "homepage_url": "https://www.pearlabyss.com/ko-KR",
    "detail_checked": true,
    "first_seen": "2026-12-04",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W50"
    ],
@@ -4366,7 +3934,7 @@
    "homepage_url": null,
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4397,7 +3965,7 @@
    "homepage_url": "https://www.hancom.com/",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
@@ -4428,7 +3996,7 @@
    "homepage_url": "https://hyundaifuturenet.com/index.do",
    "detail_checked": true,
    "first_seen": "2026-11-21",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "published_weeks": [
     "2026-W48"
    ],
