@@ -3,18 +3,6 @@
   {
    "date": "2026-12-04",
    "raw": {
-    "linkareer": 128,
-    "jasoseol": 24
-   },
-   "new": {
-    "linkareer": 128,
-    "jasoseol": 24
-   },
-   "errors": {}
-  },
-  {
-   "date": "2026-12-04",
-   "raw": {
     "linkareer": 130,
     "jasoseol": 26
    },
@@ -350,6 +338,18 @@
   },
   {
    "date": "2027-01-01",
+   "raw": {
+    "linkareer": 107,
+    "jasoseol": 16
+   },
+   "new": {
+    "linkareer": 107,
+    "jasoseol": 16
+   },
+   "errors": {}
+  },
+  {
+   "date": "2027-01-02",
    "raw": {
     "linkareer": 107,
     "jasoseol": 16
